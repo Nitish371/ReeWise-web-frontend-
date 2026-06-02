@@ -20,7 +20,7 @@ const BottomNavbar = () => {
 
   return (
     <nav className="bottom-nav-container">
-      {/* Sliding Background Indicator Pill */}
+      {/* Sliding Background Indicator Pillaar */}
       <div 
         className="nav-indicator" 
         style={{
